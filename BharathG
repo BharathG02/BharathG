@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css"/>
+  </head>
+  <body>
+      <div id="container">
+        <div id="profilephoto">
+          <img src="https://ih1.redbubble.net/image.3857625053.3654/clkf,white,white,600x600-bg,f8f8f8.jpg" alt="" />
+          <p>VK</p>
+          Crickter
+        </div>
+        <div id="profiledetails">
+          <p>name:virat</p>
+          <p>age:38</p>
+          <p>email:vk2008@gmail.com</p>
+        </div>
+      </div>
+  </body>
+</html>
+#container{
+  height:550px;
+  width:auto;
+  border:1px solid;
+  display:flex;
+  border-radius:10px;
+  background-image:linear-gradient(to right,skyblue,pink,green);
+}
+#profilephoto{
+  height:200px;
+  width:140px;
+  border:2px solid;
+  margin-left:25px;
+  margin-top:25px;
+  border-radius:15px;
+  text-align:center;
+  background:white;
+}
+
+#profiledetails{
+  height:200px;
+  width:240px;
+  border:2px solid;
+  margin-left:25px;
+  margin-top:25px;
+  border-radius:15px;
+  text-align:center;
+  background:white;
+}
+img{
+  height:100px;
+}
